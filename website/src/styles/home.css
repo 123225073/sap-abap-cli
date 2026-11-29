@@ -33,8 +33,7 @@ p, h1, h2, h3 { margin: 0; }
 .brand-dot { color: var(--accent); }
 .main-nav { display: flex; gap: 32px; align-items: center; font-size: 13px; color: #b7bfaf; }
 .main-nav a:hover, .nav-github:hover, .site-footer a:hover { color: var(--accent); }
-.nav-github { font-size: 13px; border: 1px solid #444d3b; border-radius: 6px; padding: 10px 17px; }
-.nav-github span { margin-left: 12px; }
+.nav-github { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 6px; }
 .hero { position: relative; display: grid; grid-template-columns: 1.08fr 1fr; align-items: center; gap: 58px; padding-block: 82px 76px; }
 .release-label { display: inline-flex; align-items: center; gap: 9px; color: #c6d3b7; font: 10px/1.5 ui-monospace, monospace; letter-spacing: 1.2px; padding: 8px 11px; border: 1px solid #3a462e; border-radius: 4px; background: #1d2816; }
 .status-dot { display: inline-block; flex: 0 0 auto; width: 6px; height: 6px; border-radius: 100%; background: var(--accent); }
@@ -177,7 +176,7 @@ h2 { font-size: clamp(27px, 3vw, 38px); line-height: 1.45; font-weight: 570; let
   .nav-inner { min-height: 72px; gap: 12px; flex-wrap: wrap; padding-block: 16px 13px; }
   .brand { font-size: 26px; }
   .brand img { width: 30px; height: 30px; }
-  .nav-github { font-size: 11px; padding: 8px 11px; margin-left: auto; }
+  .nav-github { margin-left: auto; }
   .main-nav { order: 3; width: 100%; justify-content: space-between; gap: 10px; font-size: 11px; margin-top: 5px; }
   .hero { grid-template-columns: 1fr; padding-block: 42px; gap: 38px; }
   .hero-copy { max-width: 530px; }
